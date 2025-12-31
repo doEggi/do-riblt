@@ -3,6 +3,7 @@
 This is an rust implementation of https://arxiv.org/abs/2402.02668 \
 It aims to be efficient.
 
+https://crates.io/crates/do-riblt
 The usage is explained in an example.
 
 The entry to using this crate is the `Encoder` struct although you have to implement `Symbol` for your data first.
